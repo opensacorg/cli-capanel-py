@@ -1,0 +1,48 @@
+Student Group ID^Student Group Name
+001^All Students
+004^Female
+003^Male
+228^Primary Language - Spanish
+229^Primary Language - Vietnamese
+230^Primary Language - Mandarin (Putonghua)
+231^Primary Language - Arabic
+232^Primary Language - Filipino (Pilipino or Tagalog)
+233^Primary Language - Cantonese
+234^Primary Language - Korean
+235^Primary Language - Hmong
+236^Primary Language - Punjabi
+237^Primary Language - Russian
+238^Primary Language - All remaining languages
+028^Migrant education
+029^Not migrant education
+099^No reported disabilities
+128^Reported disabilities
+239^Tested w/ alternate assessment
+031^Socioeconomically disadvantaged
+111^Not socioeconomically disadvantaged
+075^Race and Ethnicity - American Indian or Alaska Native
+076^Race and Ethnicity - Asian
+074^Race and Ethnicity - Black or African American
+077^Race and Ethnicity - Filipino
+078^Race and Ethnicity - Hispanic or Latino
+080^Race and Ethnicity - White
+079^Race and Ethnicity - Native Hawaiian or Pacific Islander
+144^Race and Ethnicity - Two or more races
+160^All English learners – (All ELs)
+120^ELs enrolled less than 12 months
+142^ELs enrolled 12 months or more
+250^LTEL (Long-Term English learner)
+251^AR–LTEL (At-Risk of becoming LTEL)
+050^Armed forces family member
+051^Not armed forces family member
+052^Homeless
+053^Not homeless
+240^Foster youth
+241^Not foster youth
+248^EL – less than 1 year in program
+242^EL – 1 year in program
+243^EL – 2 years in program
+244^EL – 3 years in program
+245^EL – 4 years in program
+246^EL – 5 years in program
+247^EL – 6+ years in program

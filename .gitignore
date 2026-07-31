@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+.env
+
+Summative ELPAC
+Summative Alternate ELPAC
+Smarter Balanced Summative Assessments ELA and Mathematics
+Initial ELPAC
+Initial Alternate ELPAC
+California Spanish Assessment (CSA)
+California Science Test (CAST)
+California Alternate Assessments Science
+California Alternate Assessments ELA and Mathematics
+

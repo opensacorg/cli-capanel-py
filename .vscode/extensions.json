@@ -1,0 +1,11 @@
+{
+    "recommendations": [
+        "charliermarsh.ruff",
+        "ms-python.python",
+        "mechatroner.rainbow-csv",
+        "tombi-toml.tombi",
+        "astral-sh.ty",
+        "redhat.vscode-yaml",
+        "ms-python.mypy-type-checker"
+    ]
+}
